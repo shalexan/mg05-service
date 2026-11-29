@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mg05-service"
+version = "0.2.0rc1"
+description = "Toshiba MG05 SATA diagnostics and offline Flash analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-2.0-or-later"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+emulation = ["unicorn>=2.1,<3"]
+
+[project.scripts]
+mg05-service = "mg05_service.__main__:main"
+
+[tool.setuptools]
+packages = ["mg05_service"]

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+
+*.bin
+*.rom
+*.img
+*.log
+*.jsonl
+dumps/
+captures/
